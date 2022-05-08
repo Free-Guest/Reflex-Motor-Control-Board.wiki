@@ -1,0 +1,1 @@
+#Schematic capture, focus on each section of the board and explain why something was done, formulas, justification, verification/simulation.
