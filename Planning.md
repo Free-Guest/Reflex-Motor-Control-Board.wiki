@@ -1,0 +1,1 @@
+# This is the planning section, components, pin outs, reference designs, block diagrams, etc
